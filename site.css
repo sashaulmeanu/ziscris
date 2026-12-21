@@ -70,3 +70,4 @@ footer{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center;justify-cont
 @media(max-width:520px){.top .btn{display:inline-flex;padding:9px 14px;min-height:44px;align-items:center}.top .lung,.top .in{display:none}.top .scurt{display:inline}.top .btn{margin-left:auto}}
 #fisa{padding-bottom:56px}
 .curand{display:grid;gap:18px;align-content:start;justify-items:start;font-size:21px;line-height:1.4;max-width:26em}.curand b{font-size:28px;line-height:1.15;font-stretch:88%}
+@media(max-width:1000px){.top .logo{margin-right:auto}}
