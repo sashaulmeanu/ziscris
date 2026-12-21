@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><title>Ziscris: fișa de consultație se scrie singură</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Ziscris ascultă consultația și scrie fișa în română. Medicul o citește, o corectează și o aprobă."><meta property="og:title" content="Ziscris: fișa de consultație se scrie singură"><meta property="og:description" content="Ziscris ascultă consultația și scrie fișa în română. Tu o citești, o corectezi și o aprobi."><meta property="og:type" content="website"><meta property="og:locale" content="ro_RO"><meta name="robots" content="noindex"><meta name="theme-color" content="#dcdfe1">
+<link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="preload" href="./archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./archivo-ext.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="./site.css"><script src="./start.js"></script></head>
+<body>
+<header class="top"><a class="logo" href="./"><img src="./icon.svg" alt="" width="34" height="34">ziscris</a><nav aria-label="Pagina"><a href="#proba">Încearcă</a><a href="#timp">Cât câștigi</a><a href="#pret">Preț</a><a href="#intrebari">Întrebări</a></nav><a class="btn small" href="#demo"><span class="lung">Cere o demonstrație</span><span class="scurt">Demonstrație</span></a></header>
+<main>
+<section class="track" id="track" aria-label="Cum arată o zi cu Ziscris"><div id="stage">
+<p class="big" id="t1" role="heading" aria-level="1">Pleacă <br>ultimul <br>pacient.</p>
+<p class="big" id="t2">Pleci <br>și tu.</p>
+</div><div id="deasupra">
+<div class="copy" id="hero"><p>Ziscris ascultă consultația și scrie fișa în română. Tu o citești, o corectezi și o aprobi.</p><div class="acts"><a class="btn" href="#demo">Cere o demonstrație</a><a class="btn line" href="#proba">Încearcă acum, fără cont</a></div></div>
+<div class="copy" id="voice"><h2>Vorbești cu pacientul.</h2><p class="vorba" id="say"></p></div>
+<div class="copy" id="stamp"><h2>Citești. Corectezi. Aprobi.</h2><p>Până nu o aprobi tu, fișa rămâne ciornă.</p></div>
+<div class="copy" id="end"><p>Fișa e gata. Restul serii e al tău.</p><a class="btn hot" href="#demo">Cere o demonstrație</a></div>
+</div></section>
+<section class="hero"><div class="say"><h1>Pleacă ultimul pacient. Pleci și tu.</h1><p>Ziscris ascultă consultația și scrie fișa în română. Tu o citești, o corectezi și o aprobi.</p><div class="acts"><a class="btn" href="#demo">Cere o demonstrație</a><a class="btn line" href="#proba">Încearcă acum, fără cont</a></div></div>
+<img src="./cabinet.svg" alt="Un cabinet seara: halatul e în cuier, iar pe ecran fișa este aprobată." width="1200" height="760"></section>
+
+<section class="proba" id="proba"><div class="head"><h2>Vorbește. Uite fișa.</h2><p>Spune numele câmpului, apoi ce ai de scris. Folosește doar date inventate.</p></div>
+<div class="slot" id="s-unda"></div>
+<div class="try"><div class="mouth"><p id="heard" aria-live="polite">„Motivul prezentării, durere în gât de trei zile.”</p><div class="acts"><button class="btn hot" id="play">Pune un exemplu</button><button class="btn line" id="talk" hidden>Vorbesc eu</button></div><p class="tiny" id="tip">Exemplu cu un pacient inventat.</p><p id="apoi" hidden>Vrei să vezi asta în programul tău? <a href="#demo">Cere o demonstrație</a></p></div>
+<div class="form"><div class="formtop"><strong>Fișă de consultație</strong><span>Pacient: Ioana Exemplu</span></div><dl id="fisa"></dl><p class="parafa" id="parafa" hidden>Citit și aprobat<br><b>Dr. Exemplu</b></p></div><div class="slot" id="s-proba"></div></div></section>
+
+<section class="pasi" id="pasi"><div class="pin"><div class="slot" id="s-pasi"></div><div class="text"><h2>Consultația rămâne consultație</h2><ol><li><h3>Microfon e telefonul de pe masă</h3><p>Sau calculatorul. Pornește doar cu acordul pacientului. Dacă preferi, dictezi tu după.</p></li><li><h3>Ce nu s-a spus nu se inventează</h3><p>Câmpul gol apare marcat. La celelalte vezi fraza din care vine textul.</p></li><li><h3>Fișa intră în programul tău</h3><p>Tot de aici scoți recomandările pentru pacient și ciorna scrisorii medicale.</p></li></ol></div></div></section>
+
+<section class="timp" id="timp"><div class="slot" id="s-timp" aria-hidden="true"><p class="et"><span>acum <b id="e1"></b></span><span>cu Ziscris <b id="e2"></b></span></p></div><div><h2>Câte ore scrii pe lună?</h2><p>Pune cifrele tale. Noi nu îți promitem un procent.</p>
+<label for="r1">Pacienți pe zi <output id="o1"></output></label><input type="range" id="r1" min="5" max="60" value="25"><label for="r2">Minute de scris la fiecare, acum <output id="o2"></output></label><input type="range" id="r2" min="1" max="20" value="6"><label for="r3">Minute ca să citești și să corectezi o fișă gata scrisă <output id="o3"></output></label><input type="range" id="r3" min="0" max="15" value="2"></div>
+<div class="ore" aria-live="polite"><strong id="ore"></strong><p id="oretext"></p></div><p class="spre"><a class="btn" href="#demo">Vreau să văd la mine în cabinet</a></p></section>
+
+<section class="merge" id="merge"><div class="slot" id="s-merge"></div><div class="text"><h2>Merge cu ce ai în cabinet</h2><dl><div><dt>Program în browser</dt><dd>Extensia de Chrome completează câmpurile. Tu apeși Salvează.</dd></div><div><dt>Program instalat pe Windows</dt><dd>Pui cursorul în câmp și apeși F8. Textul intră, apoi urmează câmpul următor.</dd></div><div><dt>Numele medicamentelor</dt><dd>Verificate la ortografie cu nomenclatorul Agenției Medicamentului.</dd></div><div><dt>Coduri de boală</dt><dd>Propuse din lista de 999 de coduri. Tu alegi.</dd></div><div><dt>Hârtii</dt><dd>PDF, Word, recomandări pentru pacient, ciornă de scrisoare medicală.</dd></div></dl></div></section>
+
+<section class="limite" id="limite"><div class="slot" id="s-limite"></div><div class="text"><h2>Tu ești medicul. Ziscris scrie.</h2><ul><li><b>Nu pune diagnostic</b> și nu recomandă tratament. Scrie ce s-a spus.</li><li><b>Nu dă fișa nimănui</b> până nu o aprobi. Până atunci este ciornă și scrie pe ea că este ciornă.</li><li><b>Nu păstrează sunetul.</b> Vocea merge direct la serviciul de transcriere, nu pe serverul nostru.</li><li><b>Fișele stau criptate</b>, iar fiecare medic le vede doar pe ale lui.</li></ul></div></section>
+
+<section class="pret" id="pret"><div class="slot" id="s-pret"></div><div class="text"><h2>Un preț. Toate funcțiile.</h2><div class="plan"><div class="suma"><strong>199</strong><span>lei pe lună<br>pentru un medic</span></div><ul><li>30 de zile gratuit, fără card</li><li>Consultații fără limită</li><li>Venim noi și îl instalăm lângă programul tău</li><li>Anulezi când vrei. Fișele rămân ale tale</li></ul><a class="btn" href="#demo">Începe cu o demonstrație</a></div><p class="tiny">Preț de lansare, cu TVA inclus. Pentru clinici cu peste cinci medici facem o ofertă separată.</p></div></section>
+
+<section class="faq" id="intrebari"><h2>Întrebări bune</h2><div>
+<details open><summary>O pot folosi de mâine cu pacienți reali?</summary><p>Nu de mâine. Începem cu pacienți inventați, ca să vezi cum scrie. Trecem la pacienți reali după ce semnăm contractul de prelucrare a datelor și ai textul de acord pentru pacient.</p></details>
+<details><summary>Trebuie să schimb programul din cabinet?</summary><p>Nu. Ziscris completează programul pe care îl ai. La demonstrație probăm chiar pe calculatorul tău.</p></details>
+<details><summary>Ce fac dacă scrie greșit?</summary><p>Corectezi direct în câmp, cu tastatura sau cu vocea. De aceea nicio fișă nu este gata până nu o aprobi tu.</p></details>
+<details><summary>Trimite direct în SIUI sau emite rețete electronice?</summary><p>Nu. Pentru asta e nevoie de acordul CNAS. Rețeta o faci ca până acum, iar datele le ai deja scrise.</p></details>
+<details><summary>Unde ajung datele?</summary><p>Sunetul merge la un serviciu de transcriere, iar textul la un serviciu de inteligență artificială care îl așază în fișă. Îți spunem numele lor și le trecem în contract. Fișa rămâne criptată în Ziscris.</p></details>
+<details><summary>Ce zice pacientul?</summary><p>Îl întrebi înainte. Fără acordul bifat, modul de ascultare nu pornește. Dacă nu vrea, dictezi tu după consultație.</p></details></div></section>
+
+<section class="demo" id="demo"><div class="slot" id="s-demo"></div><div><h2>Dă-ne 20 de minute, între doi pacienți.</h2><p>Venim la cabinet sau vorbim online. Vezi o consultație inventată transformată în fișă, chiar pe calculatorul tău.</p></div>
+<aside class="curand"><p><b>Programările se deschid în curând.</b></p><p>Până atunci, dictează o consultație inventată și vezi cum se completează fișa.</p><a class="btn hot" href="#proba">Încearcă acum</a></aside></section>
+</main>
+<footer><a class="logo" href="./"><img src="./icon.svg" alt="" width="34" height="34">ziscris</a><p>Zis. Scris. Făcut în București, pentru cabinetele din România.</p></footer>
+<script type="module" src="./site.js"></script></body></html>
